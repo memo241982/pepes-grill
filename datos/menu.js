@@ -58,16 +58,6 @@ window.MENU = {
           "id": "puyazo-doble",
           "nombre": "Puyazo doble",
           "precio": 100
-        },
-        {
-          "id": "chorizo-argentino-cuarto",
-          "nombre": "Chorizo argentino 1/4 libra",
-          "precio": 30
-        },
-        {
-          "id": "chorizo-argentino",
-          "nombre": "Chorizo argentino 1/2 libra",
-          "precio": 45
         }
       ]
     },
@@ -104,7 +94,7 @@ window.MENU = {
         {
           "id": "pepes-especial",
           "nombre": "Pepe's Especial",
-          "precio": 47
+          "precio": 55
         },
         {
           "id": "doble",
@@ -169,24 +159,14 @@ window.MENU = {
           "precio": 60
         },
         {
-          "id": "choripan",
-          "nombre": "Choripán",
-          "precio": 45
-        },
-        {
           "id": "puyazo-steak",
           "nombre": "Puyazo Steak",
           "precio": 70
         },
         {
-          "id": "super-steak",
-          "nombre": "Súper Steak",
-          "precio": 65
-        },
-        {
           "id": "melted-bacon",
           "nombre": "Melted Bacon",
-          "precio": 60
+          "precio": 50
         }
       ],
       "extras": [
