@@ -156,7 +156,7 @@ window.MENU = {
         {
           "id": "pepes-cheese-steak",
           "nombre": "Pepe's Cheese Steak",
-          "precio": 60
+          "precio": 55
         },
         {
           "id": "puyazo-steak",
