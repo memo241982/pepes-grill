@@ -94,7 +94,7 @@ window.MENU = {
         {
           "id": "pepes-especial",
           "nombre": "Pepe's Especial",
-          "precio": 55
+          "precio": 50
         },
         {
           "id": "doble",
