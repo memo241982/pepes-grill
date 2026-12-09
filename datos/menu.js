@@ -30,6 +30,11 @@ window.MENU = {
           "id": "papas-fritas",
           "nombre": "Papas fritas",
           "precio": 30
+        },
+        {
+          "id": "papas-especiales",
+          "nombre": "Papas especiales",
+          "precio": 45
         }
       ]
     },
@@ -161,12 +166,22 @@ window.MENU = {
         {
           "id": "puyazo-steak",
           "nombre": "Puyazo Steak",
-          "precio": 70
+          "precio": 60
         },
         {
           "id": "melted-bacon",
           "nombre": "Melted Bacon",
           "precio": 50
+        },
+        {
+          "id": "hot-dog-clasico",
+          "nombre": "Hot Dog Clásico",
+          "precio": 45
+        },
+        {
+          "id": "hot-dog-jalapeno",
+          "nombre": "Hot Dog Jalapeño",
+          "precio": 45
         }
       ],
       "extras": [
