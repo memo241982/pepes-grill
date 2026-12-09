@@ -73,8 +73,13 @@ window.MENU = {
       "columna": 2,
       "productos": [
         {
+          "id": "quesadilla",
+          "nombre": "Quesadilla",
+          "precio": 30
+        },
+        {
           "id": "quesadillas",
-          "nombre": "Quesadillas",
+          "nombre": "Quesadilla con carne",
           "precio": 45
         }
       ]
